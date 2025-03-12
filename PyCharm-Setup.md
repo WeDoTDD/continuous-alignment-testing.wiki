@@ -2,7 +2,8 @@
 
 ### Plugins
 
-Recommended plugins: 
+Recommended plugins:
+
 |Name|Link|Reason|
 |====|====|======|
 |RyeCharm|https://plugins.jetbrains.com/plugin/25230-ryecharm|uv package manager support|
